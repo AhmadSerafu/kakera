@@ -1,6 +1,6 @@
 export default function RegisterPage() {
   return (
-    <div className="w-full max-w-xl px-4">
+    <div className="w-full max-w-md px-4">
       <div className="text-center mb-8">
         <h1 className="text-4xl font-black tracking-tight text-orange-500">
           欠片 <span className="text-gray-800">Kakera!</span>
