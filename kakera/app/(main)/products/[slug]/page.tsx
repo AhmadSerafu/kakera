@@ -1,27 +1,28 @@
 import { Heart } from "lucide-react";
 import { ProductType } from "@/types";
 import AddToWishlistButton from "@/components/AddToWishlistButton";
+import { Metadata } from "next";
 
-const product: ProductType = {
-  _id: "1",
-  name: "PVC Figure Gift+ 1/8 Skirk - Carnival Gathering Ver. Genshin Impact",
-  slug: "pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact",
-  description:
-    "This stunning 1/8 scale figure depicts Skirk in her Carnival Gathering outfit. Crafted by Gift+, this figure features incredible detail and dynamic posing. A must-have for any Genshin Impact collector.",
-  excerpt: "Releases December 2026",
-  price: 950000,
-  tags: ["Genshin Impact", "PVC Figure", "Gift+", "Pre-Order"],
-  thumbnail:
-    "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
-  images: [
-    "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
-    "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
-    "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
-    "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
-  ],
-  createdAt: "2026-05-11T07:53:46.204Z",
-  updatedAt: "2026-05-11T07:53:46.204Z",
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+
+  const res = await fetch(`http://localhost:3001/products?slug=${slug}`);
+  const data = await res.json();
+  const product: ProductType = data[0];
+
+  return {
+    title: product.name,
+    description:
+      product.name + " - IDR " + product.price.toLocaleString("id-ID"),
+    openGraph: {
+      images: [product.thumbnail],
+    },
+  };
+}
 
 export default async function ProductDetailPage({
   params,
@@ -29,6 +30,9 @@ export default async function ProductDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const res = await fetch(`http://localhost:3001/products?slug=${slug}`);
+  const data = await res.json();
+  const product: ProductType = data[0];
 
   return (
     <main className="pt-4 pb-10 bg-gray-50 min-h-screen">
