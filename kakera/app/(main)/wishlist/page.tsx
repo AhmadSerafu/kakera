@@ -1,3 +1,5 @@
+"use client";
+
 import { ProductType } from "@/types";
 import ProductCard from "@/components/ProductCard";
 
