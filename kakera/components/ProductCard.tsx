@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Trash2 } from "lucide-react";
 import { ProductType } from "@/types";
 import AddToWishlistButton from "./AddToWishlistButton";
+import RemoveFromWishlistButton from "./RemoveFromWishlistButton";
 
 interface ProductCardProps {
   product: ProductType;
@@ -40,12 +41,11 @@ export default function ProductCard({
           <p className="text-orange-500 font-bold text-sm">
             IDR {product.price.toLocaleString("id-ID")}
           </p>
-          {showDelete && (
-            <button className="text-gray-400 hover:text-red-500 transition-colors cursor-pointer">
-              <Trash2 size={16} />
-            </button>
+          {showDelete ? (
+            <RemoveFromWishlistButton size="sm" />
+          ) : (
+            <AddToWishlistButton size="sm" />
           )}
-          {!showDelete && <AddToWishlistButton size="sm" />}
         </div>
       </div>
     </div>
