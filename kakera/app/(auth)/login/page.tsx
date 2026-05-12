@@ -1,3 +1,5 @@
+"use client";
+
 export default function LoginPage() {
   return (
     <div className="w-full max-w-md px-4">
