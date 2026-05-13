@@ -1,7 +1,10 @@
-import { Heart } from "lucide-react";
 import { ProductType } from "@/types";
 import AddToWishlistButton from "@/components/AddToWishlistButton";
 import { Metadata } from "next";
+import { cookies } from "next/headers";
+import { decode } from "jsonwebtoken";
+import WishlistModel from "@/db/model/WishlistModel";
+import RemoveFromWishlistButton from "@/components/RemoveFromWishlistButton";
 
 export async function generateMetadata({
   params,
@@ -10,9 +13,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
 
-  const res = await fetch(`http://localhost:3001/products?slug=${slug}`);
-  const data = await res.json();
-  const product: ProductType = data[0];
+  const res = await fetch(`http://localhost:3000/api/products/${slug}`);
+  const product: ProductType = await res.json();
 
   return {
     title: product.name,
@@ -30,13 +32,26 @@ export default async function ProductDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const res = await fetch(`http://localhost:3001/products?slug=${slug}`);
-  const data = await res.json();
-  const product: ProductType = data[0];
+  const res = await fetch(`http://localhost:3000/api/products/${slug}`);
+  const product: ProductType = await res.json();
+
+  const cookieStore = await cookies();
+  const token = cookieStore.get("Authorization")?.value;
+
+  let userId = null;
+  if (token) {
+    const tokenValue = token.split(" ")[1];
+    const payload = decode(tokenValue) as { userId: string };
+    userId = payload?.userId;
+  }
+
+  const isWishlisted = userId
+    ? await WishlistModel.isInWishlist(userId, product._id)
+    : false;
 
   return (
     <main className="pt-4 pb-10 bg-gray-50 min-h-screen">
-      <div className="container mx-auto px-8">
+      <div className="container mx-auto px-4 md:px-8">
         {/* Breadcrumb */}
         <p className="text-sm text-gray-400 mb-6">
           <a href="/" className="hover:text-orange-500">
@@ -109,9 +124,12 @@ export default async function ProductDetailPage({
                 </p>
               </div>
 
-              {/* Add to Wishlist */}
               <div className="mt-auto">
-                <AddToWishlistButton size="lg" />
+                {isWishlisted ? (
+                  <RemoveFromWishlistButton size="lg" productId={product._id} />
+                ) : (
+                  <AddToWishlistButton size="lg" productId={product._id} />
+                )}
               </div>
             </div>
           </div>
