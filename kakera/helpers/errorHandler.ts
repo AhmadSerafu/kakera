@@ -6,7 +6,7 @@ export default function errorHandler(err: unknown) {
   let status = error.status || 500;
 
   if (err instanceof ZodError) {
-    message = err.issues.map((e) => e.message).join(", ");
+    message = err.issues[0].message;
     status = 400;
   }
 

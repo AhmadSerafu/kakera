@@ -11,6 +11,7 @@ class ProductModel {
 
     const products = await this.collection()
       .find(query)
+      .sort({ _id: -1 })
       .skip(skip)
       .limit(limit)
       .toArray();
@@ -23,6 +24,10 @@ class ProductModel {
       totalPage: Math.ceil(totalData / limit),
       dataPerPage: limit,
     };
+  }
+
+  static async getProductBySlug(slug: string) {
+    return await this.collection().findOne({ slug });
   }
 }
 

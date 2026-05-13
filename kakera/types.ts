@@ -19,10 +19,11 @@ export type UserType = {
   email: string;
 };
 
-export type WishListType = {
+export type WishlistItemType = {
   _id: string;
   userId: string;
   productId: string;
+  product: ProductType;
   createdAt: string;
   updatedAt: string;
 };

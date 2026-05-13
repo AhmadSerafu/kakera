@@ -1,11 +1,12 @@
 import UserModel from "@/db/model/UserModel";
 import errorHandler from "@/helpers/errorHandler";
-import bcrypt from "bcryptjs";
+import { compareSync } from "bcryptjs";
 import z from "zod";
 import jwt from "jsonwebtoken";
+import { cookies } from "next/headers";
 
 const LoginSchema = z.object({
-  email: z.email("Invalid email format").min(1, "Email is required"),
+  email: z.string().min(1, "Email is required").email("Invalid email format"),
   password: z.string().min(1, "Password is required"),
 });
 
@@ -20,16 +21,19 @@ export async function POST(request: Request) {
       throw { status: 400, message: "Invalid email or password" };
     }
 
-    const isPasswordValid = bcrypt.compareSync(body.password, user.password);
+    const isPasswordValid = compareSync(body.password, user.password);
 
     if (!isPasswordValid) {
       throw { status: 400, message: "Invalid email or password" };
     }
 
     const access_token = jwt.sign(
-      { _id: user._id, username: user.username },
+      { userId: user._id, username: user.username },
       process.env.JWT_SECRET as string,
     );
+
+    const cookieStore = await cookies();
+    cookieStore.set("Authorization", `Bearer ${access_token}`);
 
     return Response.json({ access_token }, { status: 200 });
   } catch (error) {
