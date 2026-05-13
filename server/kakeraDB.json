@@ -8,7 +8,7 @@
       "description": "PVC Figure Gift+ 1/8 Skirk - Carnival Gathering Ver. Genshin Impact",
       "excerpt": "Releases December 2026",
       "price": 950000,
-      "tags": [],
+      "tags": ["figure", "pvc", "genshin-impact"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg"
@@ -22,7 +22,7 @@
       "description": "T-Most Figure Hatsune Miku - Vocaloid (30cm)",
       "excerpt": "Releases July 2026",
       "price": 380000,
-      "tags": [],
+      "tags": ["figure", "vocaloid", "hatsune-miku"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/t-most-figure-hatsune-miku-vocaloid-30cm-ef1549c4daea68771cf337b5904ebf7b20667ac0f39a8053ef68796e3e961ede.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/t-most-figure-hatsune-miku-vocaloid-30cm-ef1549c4daea68771cf337b5904ebf7b20667ac0f39a8053ef68796e3e961ede.jpg"
@@ -36,7 +36,7 @@
       "description": "Nendoroid Agnes Tachyon - Uma Musume: Pretty Derby (Re-Release)",
       "excerpt": "Releases September 2026",
       "price": 700000,
-      "tags": [],
+      "tags": ["nendoroid", "uma-musume"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/nendoroid-agnes-tachyon-uma-musume-pretty-derby-d3eb9d6032e248949d504df7132a575dd7d6cbd80bf88161ee7066cdf3a40f1e.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/nendoroid-agnes-tachyon-uma-musume-pretty-derby-d3eb9d6032e248949d504df7132a575dd7d6cbd80bf88161ee7066cdf3a40f1e.jpg"
@@ -50,7 +50,7 @@
       "description": "Limbus Company Plushie Faust (17cm)",
       "excerpt": "Releases October 2026",
       "price": 620000,
-      "tags": [],
+      "tags": ["plushie", "limbus-company"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/limbus-company-plushie-faust-17cm-23bb20e332feb689509d40a8f39de2f6e8019852d1333065e7bd7bbfc741505b.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/limbus-company-plushie-faust-17cm-23bb20e332feb689509d40a8f39de2f6e8019852d1333065e7bd7bbfc741505b.jpg"
@@ -64,7 +64,7 @@
       "description": "PVC Figure Gift+ 1/8 Columbina Hyposelenia - Carnival Gathering Ver. Genshin FES Shanghai 2026",
       "excerpt": "Releases September 2026",
       "price": 1050000,
-      "tags": [],
+      "tags": ["figure", "pvc", "genshin-impact"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/516997-pvc-figure-gift-18-columbina-carnival-gathering-ver-genshin-impact-1302154545.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/516997-pvc-figure-gift-18-columbina-carnival-gathering-ver-genshin-impact-1302154545.jpg"
@@ -78,7 +78,7 @@
       "description": "Nendoroid Coco - Witch Hat Atelier",
       "excerpt": "Releases September 2026",
       "price": 680000,
-      "tags": [],
+      "tags": ["nendoroid", "witch-hat-atelier"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/nendoroid-coco-witch-hat-atelier-675fb71fda848f6116cc05e98e2b9c1e182b435962c78ee2ef555ccb28fa208a.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/nendoroid-coco-witch-hat-atelier-675fb71fda848f6116cc05e98e2b9c1e182b435962c78ee2ef555ccb28fa208a.jpg"
@@ -92,7 +92,7 @@
       "description": "BiCute Dark Figure Misa Amane - Death Note (24cm)",
       "excerpt": "Releases September 2026",
       "price": 380000,
-      "tags": [],
+      "tags": ["figure", "death-note"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/bicute-dark-figure-misa-amane-death-note-24cm-fcd5c22ad866c549a4458734ce6d3bfb36db19e038809e9f5a6c7db4c207ef90.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/bicute-dark-figure-misa-amane-death-note-24cm-fcd5c22ad866c549a4458734ce6d3bfb36db19e038809e9f5a6c7db4c207ef90.jpg"
@@ -106,7 +106,7 @@
       "description": "[with Motorbike Set] Nuclear Action Figure 1/12 Klukai / HK-416 - Speed Star Ver. Girls' Frontline 2 : Exilium",
       "excerpt": "Releases December 2026",
       "price": 1550000,
-      "tags": [],
+      "tags": ["figure", "action-figure", "girls-frontline"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/with-motorbike-set-nuclear-action-figure-112-klukai-hk-416-speed-star-ver-girls-frontline-2-exilium-335122bf54ce0334fdbd0920907e14d7f916813d668f66b85c06162bd43cd6b4.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/with-motorbike-set-nuclear-action-figure-112-klukai-hk-416-speed-star-ver-girls-frontline-2-exilium-335122bf54ce0334fdbd0920907e14d7f916813d668f66b85c06162bd43cd6b4.jpg"
@@ -120,7 +120,7 @@
       "description": "Limbus Company Plushie Hong Lu (17cm)",
       "excerpt": "Releases October 2026",
       "price": 620000,
-      "tags": [],
+      "tags": ["plushie", "limbus-company"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/limbus-company-plushie-hong-lu17cm-d2de004295da3ec9f72a3c07aec3d936efbf578eb66097b4e4adc51602611fa3.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/limbus-company-plushie-hong-lu17cm-d2de004295da3ec9f72a3c07aec3d936efbf578eb66097b4e4adc51602611fa3.jpg"
@@ -134,7 +134,7 @@
       "description": "Plastic Model Kit 1/100 Mecha God Colada - Daiblos Core",
       "excerpt": "Releases June 2026",
       "price": 1650000,
-      "tags": [],
+      "tags": ["model-kit", "mecha"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/plastic-model-kit-1100-mecha-god-colada-daiblos-core-5a38814cdd6573426507a07a0f860e6d8144f6d9197dca0c7525edd326a6036c.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/plastic-model-kit-1100-mecha-god-colada-daiblos-core-5a38814cdd6573426507a07a0f860e6d8144f6d9197dca0c7525edd326a6036c.jpg"
@@ -148,7 +148,7 @@
       "description": "[Set of 6] Adorable Arts Petit Blind Box - Final Fantasy VII Rebirth Vol.1",
       "excerpt": "Releases September 2026",
       "price": 1450000,
-      "tags": [],
+      "tags": ["blind-box", "final-fantasy"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/set-of-6-adorable-arts-petit-blind-box-final-fantasy-vii-rebirth-vol1-5af269a1d28050da3ed32744bdee567a033c8013882d0ec04c8b9c8addecf54c.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/set-of-6-adorable-arts-petit-blind-box-final-fantasy-vii-rebirth-vol1-5af269a1d28050da3ed32744bdee567a033c8013882d0ec04c8b9c8addecf54c.jpg"
@@ -162,7 +162,7 @@
       "description": "[Gold Voyage SALE] [Random] Blokees DaaLaMode Series Model Kit Q Version Hatsune Miku Blind Box - Musical Prelude Ver. Vocaloid",
       "excerpt": "[Gold Voyage SALE] [Random] Blokees DaaLaMode Seri",
       "price": 259000,
-      "tags": [],
+      "tags": ["model-kit", "blind-box", "vocaloid", "hatsune-miku"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/544744-random-blokees-daalamode-series-model-kit-q-version-hatsune-miku-blind-box-musical-prelude-ver-vocaloid-610197982.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/544744-random-blokees-daalamode-series-model-kit-q-version-hatsune-miku-blind-box-musical-prelude-ver-vocaloid-610197982.jpg"
@@ -176,7 +176,7 @@
       "description": "[FLASH PO] Desktop Cute Figure Frieren - Roomwear Ver. Sousou no Frieren (13cm) (Re-Release)",
       "excerpt": "Releases February 2026",
       "price": 350000,
-      "tags": [],
+      "tags": ["figure", "frieren"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/360901-desktop-cute-figure-frieren-roomwear-ver-sousou-no-frieren-13cm.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/360901-desktop-cute-figure-frieren-roomwear-ver-sousou-no-frieren-13cm.jpg"
@@ -190,7 +190,7 @@
       "description": "Dressta Figure Violet - Violet Evergarden (18cm)",
       "excerpt": "Releases November 2026",
       "price": 1450000,
-      "tags": [],
+      "tags": ["figure", "violet-evergarden"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/dressta-figure-violet-violet-evergarden-18cm-63944952aab566d902709e4cedb9a9f21a8a08014fd2d74a1166ca490f8e3bc5.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/dressta-figure-violet-violet-evergarden-18cm-63944952aab566d902709e4cedb9a9f21a8a08014fd2d74a1166ca490f8e3bc5.jpg"
@@ -204,7 +204,7 @@
       "description": "SHF S.H.Figuarts Anby Demara - Soldier 0 Ver. Zenless Zone Zero",
       "excerpt": "Releases January 2027",
       "price": 1750000,
-      "tags": [],
+      "tags": ["figure", "action-figure", "zenless-zone-zero"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/shf-shfiguarts-anby-demara-soldier-0-ver-zenless-zone-zero-e723b666ddb53f2a5a53d9901a2e56881fee859d631e77377723b69327c2d103.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/shf-shfiguarts-anby-demara-soldier-0-ver-zenless-zone-zero-e723b666ddb53f2a5a53d9901a2e56881fee859d631e77377723b69327c2d103.jpg"
@@ -218,7 +218,7 @@
       "description": "Pop Up Parade Figure L Size Hatsune Miku - Rabbit Hole Ver. Vocaloid (24cm)",
       "excerpt": "Releases September 2026",
       "price": 940000,
-      "tags": [],
+      "tags": ["figure", "vocaloid", "hatsune-miku"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/pop-up-parade-figure-l-size-hatsune-miku-rabbit-hole-ver-vocaloid-0546bb830ab407fc9dcf861cac866a76b34f60a3c5548db96b1f617b727edfb8.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/pop-up-parade-figure-l-size-hatsune-miku-rabbit-hole-ver-vocaloid-0546bb830ab407fc9dcf861cac866a76b34f60a3c5548db96b1f617b727edfb8.jpg"
@@ -232,7 +232,7 @@
       "description": "Noodle Stopper Figure Blanc - Shine of Love Ver. Goddess of Victory: NIKKE (11cm)",
       "excerpt": "Releases September 2026",
       "price": 350000,
-      "tags": [],
+      "tags": ["figure", "nikke"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/noodle-stopper-figure-blanc-shine-of-love-ver-goddess-of-victory-nikke-11cm-87a34a33e6e7d68d7de9265bd34228c712de5d27c9eb5527a52c984b5b35bb38.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/noodle-stopper-figure-blanc-shine-of-love-ver-goddess-of-victory-nikke-11cm-87a34a33e6e7d68d7de9265bd34228c712de5d27c9eb5527a52c984b5b35bb38.jpg"
@@ -246,7 +246,7 @@
       "description": "PVC Figure Gift+ 1/8 Skadi - Wilderness Moment Ver. Arknights",
       "excerpt": "Releases November 2026",
       "price": 880000,
-      "tags": [],
+      "tags": ["figure", "pvc", "arknights"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skadi-wilderness-moment-ver-arknights-60859f33c71fbcd2551632671680f53642cfd53d035899c38e817ce181c5031b.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skadi-wilderness-moment-ver-arknights-60859f33c71fbcd2551632671680f53642cfd53d035899c38e817ce181c5031b.jpg"
@@ -260,7 +260,7 @@
       "description": "Aemeath Voyaging Star's Farewell Series Soaring Tunes Male Rover Style Themed Gift Box - Wuthering Waves",
       "excerpt": "Releases August 2026",
       "price": 890000,
-      "tags": [],
+      "tags": ["merchandise", "wuthering-waves"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/550285-aemeath-voyaging-stars-farewell-series-soaring-tunes-male-rover-style-themed-gift-box-wuthering-waves.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/550285-aemeath-voyaging-stars-farewell-series-soaring-tunes-male-rover-style-themed-gift-box-wuthering-waves.jpg"
@@ -274,7 +274,7 @@
       "description": "[Gold Voyage SALE] [Random] Hatsune Miku Snowy Night Series Wristwatch Blind Box",
       "excerpt": "[Gold Voyage SALE] [Random] Hatsune Miku Snowy Nig",
       "price": 179000,
-      "tags": [],
+      "tags": ["merchandise", "blind-box", "vocaloid", "hatsune-miku"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/539613-random-hatsune-miku-snowy-night-series-wristwatch-blind-box.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/539613-random-hatsune-miku-snowy-night-series-wristwatch-blind-box.jpg"
@@ -288,7 +288,7 @@
       "description": "[Gold Voyage SALE] Noodle Stopper Figure Surtr - Energy Link Ver. Arknights (15cm)",
       "excerpt": "[Gold Voyage SALE] Noodle Stopper Figure Surtr - E",
       "price": 449000,
-      "tags": [],
+      "tags": ["figure", "arknights"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/416632-noodle-stopper-surtr-energy-link-ver-arknights-15cm.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/416632-noodle-stopper-surtr-energy-link-ver-arknights-15cm.jpg"
@@ -302,7 +302,7 @@
       "description": "[Gold Voyage SALE] [Exclusive Sale] Nendoroid The Herta - Honkai: Star Rail",
       "excerpt": "[Gold Voyage SALE] [Exclusive Sale] Nendoroid The ",
       "price": 899000,
-      "tags": [],
+      "tags": ["nendoroid", "honkai-star-rail"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/411877-nendoroid-the-herta-honkai-star-rail-663847976.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/411877-nendoroid-the-herta-honkai-star-rail-663847976.jpg"
@@ -311,12 +311,12 @@
       "updatedAt": "2026-05-11T07:53:46.204Z"
     },
     {
-      "name": "[Gold Voyage SALE] [Random] POP MART x GONG Sousou no Frieren Sitting Mini Figure Series Blind Box ",
+      "name": "[Gold Voyage SALE] [Random] POP MART x GONG Sousou no Frieren Sitting Mini Figure Series Blind Box",
       "slug": "pop-mart-x-gong-sousou-no-frieren-sitting-mini-figure-series-blind-box",
-      "description": "[Gold Voyage SALE] [Random] POP MART x GONG Sousou no Frieren Sitting Mini Figure Series Blind Box ",
+      "description": "[Gold Voyage SALE] [Random] POP MART x GONG Sousou no Frieren Sitting Mini Figure Series Blind Box",
       "excerpt": "[Gold Voyage SALE] [Random] POP MART x GONG Sousou",
       "price": 279000,
-      "tags": [],
+      "tags": ["blind-box", "frieren"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/522587-random-pop-mart-x-gong-sousou-no-frieren-sitting-mini-figure-series-blind-box-1799109526.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/522587-random-pop-mart-x-gong-sousou-no-frieren-sitting-mini-figure-series-blind-box-1799109526.jpg"
@@ -330,7 +330,7 @@
       "description": "PVC Figure 1/6 Snow Ivor - Regular Edition Ver. Illustration by Saro",
       "excerpt": "Releases October 2026",
       "price": 1550000,
-      "tags": [],
+      "tags": ["figure", "pvc", "original"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/pvc-figure-16-snow-ivor-regular-edition-ver-illustration-by-saro-24ba3a4d68313fccedf0f0f9238381e48985ef7bdf04c63e54ef7810adcc7fb2.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/pvc-figure-16-snow-ivor-regular-edition-ver-illustration-by-saro-24ba3a4d68313fccedf0f0f9238381e48985ef7bdf04c63e54ef7810adcc7fb2.jpg"
@@ -344,7 +344,7 @@
       "description": "[Gold Voyage SALE] Luminasta Figure Gojo Satoru - Hollow Purple / Kyoshiki Murasaki Ver. Jujutsu Kaisen (21cm)",
       "excerpt": "[Gold Voyage SALE] Luminasta Figure Gojo Satoru - ",
       "price": 419000,
-      "tags": [],
+      "tags": ["figure", "jujutsu-kaisen"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/420965-luminasta-figure-gojo-satoru-hollow-purple-kyoshiki-murasaki-ver-jujutsu-kaisen-1130681808.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/420965-luminasta-figure-gojo-satoru-hollow-purple-kyoshiki-murasaki-ver-jujutsu-kaisen-1130681808.jpg"
@@ -358,7 +358,7 @@
       "description": "Form-ism Figure Chrono - Chrono Trigger",
       "excerpt": "Releases September 2026",
       "price": 1050000,
-      "tags": [],
+      "tags": ["figure", "chrono-trigger"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/form-ism-figure-chrono-chrono-trigger-751f277fe5d8c6ac4cb55196a5123c62e0f3598bdac8fd7b18015787ed2a81a6.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/form-ism-figure-chrono-chrono-trigger-751f277fe5d8c6ac4cb55196a5123c62e0f3598bdac8fd7b18015787ed2a81a6.jpg"
@@ -367,12 +367,12 @@
       "updatedAt": "2026-05-11T07:53:46.204Z"
     },
     {
-      "name": "Wuthering Waves x MOONDROP Collaboration U.C.T.S. Hybrid Dual Driver Ultra Hifi Sound  OWS Earphone / Ear-Clip Earbuds",
+      "name": "Wuthering Waves x MOONDROP Collaboration U.C.T.S. Hybrid Dual Driver Ultra Hifi Sound OWS Earphone / Ear-Clip Earbuds",
       "slug": "wuthering-waves-x-moondrop-collaboration-ucts-hybrid-dual-driver-ultra-hifi-sound-ows-earphone-earclip-earbuds",
-      "description": "Wuthering Waves x MOONDROP Collaboration U.C.T.S. Hybrid Dual Driver Ultra Hifi Sound  OWS Earphone / Ear-Clip Earbuds",
+      "description": "Wuthering Waves x MOONDROP Collaboration U.C.T.S. Hybrid Dual Driver Ultra Hifi Sound OWS Earphone / Ear-Clip Earbuds",
       "excerpt": "Releases July 2026",
       "price": 1050000,
-      "tags": [],
+      "tags": ["merchandise", "wuthering-waves", "earphone"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/519587-wuthering-waves-x-moondrop-collaboration-ucts-hybrid-dual-driver-ultra-hifi-sound-ows-earphone-ear-clip-earbuds.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/519587-wuthering-waves-x-moondrop-collaboration-ucts-hybrid-dual-driver-ultra-hifi-sound-ows-earphone-ear-clip-earbuds.jpg"
@@ -386,7 +386,7 @@
       "description": "[REVIVE] Maximatic Figure Stark - Sousou no Frieren (29cm)",
       "excerpt": "Releases May 2026",
       "price": 580000,
-      "tags": [],
+      "tags": ["figure", "frieren"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/518293-maximatic-figure-stark-sousou-no-frieren-29cm.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/518293-maximatic-figure-stark-sousou-no-frieren-29cm.jpg"
@@ -400,7 +400,7 @@
       "description": "Kal'tsit Childhood innocence Plush Keychain - Arknights (16cm)",
       "excerpt": "Order Closed",
       "price": 180000,
-      "tags": [],
+      "tags": ["plushie", "keychain", "arknights"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/kaltsit-childhood-innocence-plush-keychain-arknights-16cm-d39e8aa90dd5499030f4c6a626b863d1df1dbb3b3527ea713c1c58c4f63c80a3.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/kaltsit-childhood-innocence-plush-keychain-arknights-16cm-d39e8aa90dd5499030f4c6a626b863d1df1dbb3b3527ea713c1c58c4f63c80a3.jpg"
@@ -414,7 +414,7 @@
       "description": "Model Kit Motor Nuclear MNP-CR02A Type-65 JiHu-II - Assault Ver.",
       "excerpt": "Releases May 2026",
       "price": 950000,
-      "tags": [],
+      "tags": ["model-kit", "mecha"],
       "thumbnail": "https://kyoucdn.id/thumbnail/items/model-kit-motor-nuclear-mnp-cr02a-type-65-jihu-ii-assault-ver-739c9d69b8041f2088fa63d3c969a4fb4f261462dffd44ba7cfaf80254f5ba85.jpg",
       "images": [
         "https://kyoucdn.id/thumbnail/items/model-kit-motor-nuclear-mnp-cr02a-type-65-jihu-ii-assault-ver-739c9d69b8041f2088fa63d3c969a4fb4f261462dffd44ba7cfaf80254f5ba85.jpg"
