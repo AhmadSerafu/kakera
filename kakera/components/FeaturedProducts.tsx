@@ -2,102 +2,31 @@ import { ProductType } from "@/types";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import ProductCard from "./ProductCard";
+import WishlistModel from "@/db/model/WishlistModel";
+import { decode } from "jsonwebtoken";
+import { cookies } from "next/headers";
 
-const featuredProducts: ProductType[] = [
-  {
-    _id: "1",
-    name: "PVC Figure Gift+ 1/8 Skirk - Carnival Gathering Ver. Genshin Impact",
-    slug: "pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact",
-    description:
-      "PVC Figure Gift+ 1/8 Skirk - Carnival Gathering Ver. Genshin Impact",
-    excerpt: "Releases December 2026",
-    price: 950000,
-    tags: [],
-    thumbnail:
-      "https://kyoucdn.id/thumbnail/items/pvc-figure-gift-18-skirk-carnival-gathering-ver-genshin-impact-11be47d64d04bbb319ccb7e6ae1d487f914635ad9c0d4604809fc75f269e18ec.jpg",
-    images: [],
-    createdAt: "2026-05-11T07:53:46.204Z",
-    updatedAt: "2026-05-11T07:53:46.204Z",
-  },
-  {
-    _id: "2",
-    name: "T-Most Figure Hatsune Miku - Vocaloid (30cm)",
-    slug: "tmost-figure-hatsune-miku-vocaloid-30cm",
-    description: "T-Most Figure Hatsune Miku - Vocaloid (30cm)",
-    excerpt: "Releases July 2026",
-    price: 380000,
-    tags: [],
-    thumbnail:
-      "https://kyoucdn.id/thumbnail/items/t-most-figure-hatsune-miku-vocaloid-30cm-ef1549c4daea68771cf337b5904ebf7b20667ac0f39a8053ef68796e3e961ede.jpg",
-    images: [],
-    createdAt: "2026-05-11T07:53:46.204Z",
-    updatedAt: "2026-05-11T07:53:46.204Z",
-  },
-  {
-    _id: "3",
-    name: "Nendoroid Agnes Tachyon - Uma Musume: Pretty Derby",
-    slug: "nendoroid-agnes-tachyon-uma-musume-pretty-derby-rerelease",
-    description:
-      "Nendoroid Agnes Tachyon - Uma Musume: Pretty Derby (Re-Release)",
-    excerpt: "Releases September 2026",
-    price: 700000,
-    tags: [],
-    thumbnail:
-      "https://kyoucdn.id/thumbnail/items/nendoroid-agnes-tachyon-uma-musume-pretty-derby-d3eb9d6032e248949d504df7132a575dd7d6cbd80bf88161ee7066cdf3a40f1e.jpg",
-    images: [],
-    createdAt: "2026-05-11T07:53:46.204Z",
-    updatedAt: "2026-05-11T07:53:46.204Z",
-  },
-  {
-    _id: "4",
-    name: "Nendoroid Coco - Witch Hat Atelier",
-    slug: "nendoroid-coco-witch-hat-atelier",
-    description: "Nendoroid Coco - Witch Hat Atelier",
-    excerpt: "Releases September 2026",
-    price: 680000,
-    tags: [],
-    thumbnail:
-      "https://kyoucdn.id/thumbnail/items/nendoroid-coco-witch-hat-atelier-675fb71fda848f6116cc05e98e2b9c1e182b435962c78ee2ef555ccb28fa208a.jpg",
-    images: [],
-    createdAt: "2026-05-11T07:53:46.204Z",
-    updatedAt: "2026-05-11T07:53:46.204Z",
-  },
-  {
-    _id: "5",
-    name: "Pop Up Parade Figure L Size Hatsune Miku - Rabbit Hole Ver.",
-    slug: "pop-up-parade-figure-l-size-hatsune-miku-rabbit-hole-ver-vocaloid-24cm",
-    description:
-      "Pop Up Parade Figure L Size Hatsune Miku - Rabbit Hole Ver. Vocaloid (24cm)",
-    excerpt: "Releases September 2026",
-    price: 940000,
-    tags: [],
-    thumbnail:
-      "https://kyoucdn.id/thumbnail/items/pop-up-parade-figure-l-size-hatsune-miku-rabbit-hole-ver-vocaloid-0546bb830ab407fc9dcf861cac866a76b34f60a3c5548db96b1f617b727edfb8.jpg",
-    images: [],
-    createdAt: "2026-05-11T07:53:46.204Z",
-    updatedAt: "2026-05-11T07:53:46.204Z",
-  },
-  {
-    _id: "6",
-    name: "SHF S.H.Figuarts Anby Demara - Soldier 0 Ver. Zenless Zone Zero",
-    slug: "shf-shfiguarts-anby-demara-soldier-0-ver-zenless-zone-zero",
-    description:
-      "SHF S.H.Figuarts Anby Demara - Soldier 0 Ver. Zenless Zone Zero",
-    excerpt: "Releases January 2027",
-    price: 1750000,
-    tags: [],
-    thumbnail:
-      "https://kyoucdn.id/thumbnail/items/shf-shfiguarts-anby-demara-soldier-0-ver-zenless-zone-zero-e723b666ddb53f2a5a53d9901a2e56881fee859d631e77377723b69327c2d103.jpg",
-    images: [],
-    createdAt: "2026-05-11T07:53:46.204Z",
-    updatedAt: "2026-05-11T07:53:46.204Z",
-  },
-];
+export default async function FeaturedProducts() {
+  const res = await fetch("http://localhost:3000/api/products?limit=6");
+  const data = await res.json();
 
-export default function FeaturedProducts() {
+  const cookieStore = await cookies();
+  const token = cookieStore.get("Authorization")?.value;
+
+  let userId = null;
+  if (token) {
+    const tokenValue = token.split(" ")[1];
+    const payload = decode(tokenValue) as { userId: string };
+    userId = payload?.userId;
+  }
+
+  const wishlistedIds = userId
+    ? await WishlistModel.getWishlistedProductIds(userId)
+    : [];
+
   return (
     <section className="py-16 bg-gray-50">
-      <div className="container mx-auto px-8">
+      <div className="container mx-auto px-4 md:px-8">
         <div className="flex items-center justify-between mb-8">
           <div>
             <h2 className="text-3xl font-black text-gray-800">
@@ -109,14 +38,18 @@ export default function FeaturedProducts() {
           </div>
           <Link
             href="/products"
-            className="text-orange-500 font-semibold hover:underline flex items-center gap-1"
+            className="text-orange-500 font-semibold hover:underline flex items-center gap-1 shrink-0"
           >
             See All <ArrowRight size={16} />
           </Link>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
-          {featuredProducts.map((product) => (
-            <ProductCard key={product._id} product={product} />
+          {data.data?.map((product: ProductType) => (
+            <ProductCard
+              key={product._id}
+              product={product}
+              isWishlisted={wishlistedIds.includes(product._id)}
+            />
           ))}
         </div>
       </div>

@@ -3,11 +3,11 @@ import Link from "next/link";
 export default function Banner() {
   return (
     <div className="relative bg-orange-500 overflow-hidden">
-      <div className="container mx-auto px-8 py-20 flex flex-col items-center text-center gap-6">
+      <div className="container mx-auto px-4 md:px-8 py-20 flex flex-col items-center text-center gap-6">
         <span className="bg-white text-orange-500 text-sm font-bold px-4 py-1 rounded-full">
           New Arrivals 2026
         </span>
-        <h1 className="text-5xl font-black text-white leading-tight">
+        <h1 className="text-4xl md:text-5xl font-black text-white leading-tight">
           Collect Your <br />
           <span className="text-yellow-300">Favorite Characters</span>
         </h1>
@@ -23,7 +23,7 @@ export default function Banner() {
             Shop Now
           </Link>
           <Link
-            href="/wishlist"
+            href="/wishlists"
             className="border-2 border-white text-white font-bold px-6 py-3 rounded-lg hover:bg-orange-600 transition-colors"
           >
             My Wishlist
