@@ -1,19 +1,50 @@
 "use client";
 
 import { Search } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { useEffect, useState } from "react";
 
 export default function SearchBar() {
+  const searchParams = useSearchParams();
+  const initialSearch = searchParams.get("search") || "";
+  const [search, setSearch] = useState(searchParams.get("search") || "");
+
+  const handleSearch = () => {
+    window.location.href = `/products?search=${search}`;
+  };
+
+  useEffect(() => {
+    if (search === initialSearch) return;
+
+    const timer = setTimeout(() => {
+      handleSearch();
+    }, 500);
+
+    return () => clearTimeout(timer);
+  }, [search]);
+
   return (
-    <div className="relative w-64">
-      <Search
-        size={18}
-        className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
-      />
+    <div className="relative w-full">
       <input
         type="text"
+        value={search}
         placeholder="Search figures..."
-        className="w-full pl-10 pr-4 py-2.5 border border-gray-300 rounded-lg text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-orange-400 focus:border-transparent"
+        onChange={(e) => {
+          setSearch(e.target.value);
+        }}
+        onKeyDown={(e) => {
+          if (e.key === "Enter") handleSearch();
+        }}
+        className="w-full pl-4 pr-12 py-2.5 border border-gray-200 rounded-full text-sm text-gray-900 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-orange-400 focus:border-transparent"
       />
+      <button
+        onClick={() => {
+          handleSearch();
+        }}
+        className="absolute right-1 top-1/2 -translate-y-1/2 bg-orange-500 hover:bg-orange-600 text-white p-2 rounded-full transition-colors cursor-pointer"
+      >
+        <Search size={16} />
+      </button>
     </div>
   );
 }
