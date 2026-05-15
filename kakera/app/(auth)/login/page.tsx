@@ -6,10 +6,12 @@ import { toast } from "react-toastify";
 export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     try {
+      setLoading(true);
       const res = await fetch("/api/login", {
         method: "POST",
         body: JSON.stringify({ email, password }),
@@ -23,14 +25,13 @@ export default function LoginPage() {
         throw response;
       }
 
-      toast.success("Login success!");
-      setTimeout(() => {
-        window.location.href = "/products";
-      }, 300);
+      window.location.href = "/products";
     } catch (error) {
       toast.error(
         (error as Error).message || "An error occurred while logging in",
       );
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -73,9 +74,35 @@ export default function LoginPage() {
         </div>
         <button
           type="submit"
-          className="bg-orange-500 cursor-pointer hover:bg-orange-600 transition-colors text-white font-semibold py-3 text-base rounded-lg mt-1"
+          disabled={loading}
+          className="bg-orange-500 cursor-pointer hover:bg-orange-600 transition-colors text-white font-semibold py-3 text-base rounded-lg mt-1 disabled:opacity-70 disabled:cursor-not-allowed"
         >
-          Sign In
+          {loading ? (
+            <span className="flex items-center justify-center gap-2">
+              <svg
+                className="animate-spin h-5 w-5"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <circle
+                  className="opacity-25"
+                  cx="12"
+                  cy="12"
+                  r="10"
+                  stroke="currentColor"
+                  strokeWidth="4"
+                />
+                <path
+                  className="opacity-75"
+                  fill="currentColor"
+                  d="M4 12a8 8 0 018-8v8z"
+                />
+              </svg>
+              Signing in...
+            </span>
+          ) : (
+            "Sign In"
+          )}
         </button>
         <p className="text-center text-sm text-gray-500">
           Don't have an account?{" "}
