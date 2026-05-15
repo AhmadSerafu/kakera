@@ -6,15 +6,18 @@ import { useEffect, useState } from "react";
 
 export default function SearchBar() {
   const searchParams = useSearchParams();
-  const initialSearch = searchParams.get("search") || "";
   const [search, setSearch] = useState(searchParams.get("search") || "");
+  const [isMounted, setIsMounted] = useState(false);
 
   const handleSearch = () => {
     window.location.href = `/products?search=${search}`;
   };
 
   useEffect(() => {
-    if (search === initialSearch) return;
+    if (!isMounted) {
+      setIsMounted(true);
+      return;
+    }
 
     const timer = setTimeout(() => {
       handleSearch();

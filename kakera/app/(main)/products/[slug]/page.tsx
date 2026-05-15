@@ -13,7 +13,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
 
-  const res = await fetch(`http://localhost:3000/api/products/${slug}`);
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_BASE_URL}/api/products/${slug}`,
+  );
   const product: ProductType = await res.json();
 
   return {
@@ -32,7 +34,9 @@ export default async function ProductDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const res = await fetch(`http://localhost:3000/api/products/${slug}`);
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_BASE_URL}/api/products/${slug}`,
+  );
   const product: ProductType = await res.json();
 
   const cookieStore = await cookies();

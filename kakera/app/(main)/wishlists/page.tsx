@@ -13,7 +13,7 @@ export default function WishlistPage() {
   const fetchWishlistItems = async () => {
     try {
       setLoading(true);
-      const res = await fetch("http://localhost:3000/api/wishlists");
+      const res = await fetch("/api/wishlists");
       const data = await res.json();
       setWishlistItems(data);
     } catch (error) {

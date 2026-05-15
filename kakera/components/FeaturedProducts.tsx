@@ -7,7 +7,9 @@ import { decode } from "jsonwebtoken";
 import { cookies } from "next/headers";
 
 export default async function FeaturedProducts() {
-  const res = await fetch("http://localhost:3000/api/products?limit=6");
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_BASE_URL}/api/products?limit=6`,
+  );
   const data = await res.json();
 
   const cookieStore = await cookies();
