@@ -1,3 +1,4 @@
+import { ObjectId } from "mongodb";
 import { database } from "../config/mongodb";
 
 class ProductModel {
@@ -5,16 +6,75 @@ class ProductModel {
     return database.collection("products");
   }
 
-  static async getAllProducts(search: string, page: number, limit: number) {
+  static async getAllProducts(
+    search: string,
+    page: number,
+    limit: number,
+    userId?: string,
+  ) {
     const query = search ? { name: { $regex: search, $options: "i" } } : {};
     const skip = (page - 1) * limit;
 
-    const products = await this.collection()
-      .find(query)
-      .sort({ _id: -1 })
-      .skip(skip)
-      .limit(limit)
-      .toArray();
+    const pipeline = [
+      {
+        $match: {
+          name: {
+            $regex: search,
+            $options: "i",
+          },
+        },
+      },
+      {
+        $sort: {
+          _id: -1,
+        },
+      },
+      {
+        $skip: skip,
+      },
+      {
+        $limit: limit,
+      },
+      {
+        $lookup: {
+          from: "wishlists",
+          localField: "_id",
+          foreignField: "productId",
+          as: "isWishlisted",
+        },
+      },
+      ...(userId
+        ? [
+            {
+              $addFields: {
+                isWishlisted: {
+                  $filter: {
+                    input: "$isWishlisted",
+                    as: "wishlist",
+                    cond: {
+                      $eq: ["$$wishlist.userId", new ObjectId(userId)],
+                    },
+                  },
+                },
+              },
+            },
+          ]
+        : []),
+      {
+        $addFields: {
+          isWishlisted: {
+            $gt: [
+              {
+                $size: "$isWishlisted",
+              },
+              0,
+            ],
+          },
+        },
+      },
+    ];
+
+    const products = await this.collection().aggregate(pipeline).toArray();
     const totalData = await this.collection().countDocuments(query);
 
     return {
