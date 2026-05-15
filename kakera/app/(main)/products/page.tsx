@@ -2,9 +2,9 @@
 
 import ProductCard from "@/components/ProductCard";
 import SkeletonCard from "@/components/SkeletonCard";
-import { ProductType, WishlistItemType } from "@/types";
+import { ProductType } from "@/types";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import InfiniteScroll from "react-infinite-scroll-component";
 
 export default function ProductsPage() {
@@ -14,12 +14,11 @@ export default function ProductsPage() {
   const [products, setProducts] = useState<ProductType[]>([]);
   const [hasMore, setHasMore] = useState(true);
   const [page, setPage] = useState(1);
-  const [wishlistedProducts, setWishlistedProducts] = useState<string[]>([]);
 
   const fetchProducts = async (currentPage: number) => {
     try {
       const res = await fetch(
-        `http://localhost:3000/api/products?page=${currentPage}&search=${search}`,
+        `/api/products?page=${currentPage}&search=${search}`,
       );
       const data = await res.json();
 
@@ -34,29 +33,13 @@ export default function ProductsPage() {
     }
   };
 
-  const fetchWishlistedProducts = async () => {
-    try {
-      const res = await fetch("http://localhost:3000/api/wishlists");
-
-      if (res.status === 401) {
-        setWishlistedProducts([]);
-        return;
-      }
-
-      const data = await res.json();
-      setWishlistedProducts(
-        data.map((item: WishlistItemType) => item.productId),
-      );
-    } catch (error) {
-      console.error(error);
-    }
+  const updateWishlist = (id: string, isWishlisted: boolean) => {
+    setProducts((prev) =>
+      prev.map((p) => (p._id === id ? { ...p, isWishlisted } : p)),
+    );
   };
 
   const loadMore = () => fetchProducts(page);
-
-  useEffect(() => {
-    fetchWishlistedProducts();
-  }, []);
 
   return (
     <main className="pt-8 pb-10 bg-gray-50 min-h-screen">
@@ -102,15 +85,9 @@ export default function ProductsPage() {
                 <ProductCard
                   key={product._id}
                   product={product}
-                  isWishlisted={wishlistedProducts.includes(product._id)}
-                  onAdd={() =>
-                    setWishlistedProducts((prev) => [...prev, product._id])
-                  }
-                  onRemove={() =>
-                    setWishlistedProducts((prev) =>
-                      prev.filter((id) => id !== product._id),
-                    )
-                  }
+                  isWishlisted={product.isWishlisted}
+                  onAdd={() => updateWishlist(product._id, true)}
+                  onRemove={() => updateWishlist(product._id, false)}
                 />
               ))}
             </div>

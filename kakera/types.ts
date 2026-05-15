@@ -10,6 +10,7 @@ export type ProductType = {
   images: string[];
   createdAt: string;
   updatedAt: string;
+  isWishlisted?: boolean;
 };
 
 export type UserType = {
