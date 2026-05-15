@@ -16,8 +16,13 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Kakera",
   description: "Your trusted anime collectibles store",
+  openGraph: {
+    title: "Kakera",
+    description: "Your trusted anime collectibles store",
+    images: ["/og-image.jpg"],
+    siteName: "Kakera",
+  },
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
