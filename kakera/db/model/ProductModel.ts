@@ -35,16 +35,17 @@ class ProductModel {
       {
         $limit: limit,
       },
-      {
-        $lookup: {
-          from: "wishlists",
-          localField: "_id",
-          foreignField: "productId",
-          as: "isWishlisted",
-        },
-      },
+
       ...(userId
         ? [
+            {
+              $lookup: {
+                from: "wishlists",
+                localField: "_id",
+                foreignField: "productId",
+                as: "isWishlisted",
+              },
+            },
             {
               $addFields: {
                 isWishlisted: {
@@ -58,20 +59,15 @@ class ProductModel {
                 },
               },
             },
-          ]
-        : []),
-      {
-        $addFields: {
-          isWishlisted: {
-            $gt: [
-              {
-                $size: "$isWishlisted",
+            {
+              $addFields: {
+                isWishlisted: {
+                  $gt: [{ $size: "$isWishlisted" }, 0],
+                },
               },
-              0,
-            ],
-          },
-        },
-      },
+            },
+          ]
+        : [{ $addFields: { isWishlisted: false } }]),
     ];
 
     const products = await this.collection().aggregate(pipeline).toArray();
