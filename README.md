@@ -2,6 +2,8 @@
 
 Your trusted anime collectibles store in Indonesia. Browse, wishlist, and discover the latest anime figures, nendoroids, and collectibles — all in one place.
 
+🔗 **Live Demo:** [kakera-five.vercel.app](https://kakera-five.vercel.app)
+
 ## Screenshots
 
 <table>
