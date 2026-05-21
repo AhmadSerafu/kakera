@@ -1,53 +1,80 @@
-[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-2e0aaae1b6195c2367325f4f02e2d04e9abb55f0b24a779b69b11b9e10269abc.svg)](https://classroom.github.com/online_ide?assignment_repo_id=23877038&assignment_repo_type=AssignmentRepo)
-# My eCommerce App
+# 欠片 Kakera
 
-## Tujuan Pembelajaran
+Your trusted anime collectibles store in Indonesia. Browse, wishlist, and discover the latest anime figures, nendoroids, and collectibles — all in one place.
 
-- Student mampu membuat aplikasi server dengan menggunakan menggunakan Typescript, NEXT.js dan melakukan proses CRUD dengan database MongoDB
-- Student mampu membuat web aplikasi dengan menggunakan framework NEXT.js
-- Student mampu menghandle navigasi pada NEXT.js
-- Student mampu menghandle authentikasi pada NEXT.js
-- Student mampu mengimplementasikan CSR & SSR pada NEXT.js
+## Screenshots
 
-## Aturan Umum
+| Home                     | Products                         |
+| ------------------------ | -------------------------------- |
+| ![Home](./docs/home.png) | ![Products](./docs/products.png) |
 
-Challenge Hacktiv8 bersifat latihan WAJIB yang menjunjung tinggi INTEGRITAS. Segala bentuk ketidakjujuran meliputi peniruan, plagiarisme, pemalsuan pengerjaan akan mendapatkan tindakan tegas dari akademik.
+| Product Detail               | Wishlist                         |
+| ---------------------------- | -------------------------------- |
+| ![Detail](./docs/detail.png) | ![Wishlist](./docs/wishlist.png) |
 
-Untuk melatih best practice di lapangan kerja, student diharuskan untuk melakukan git commit minimal 1 hari 4 kali dengan message yang deskriptif atau commit message yang sesuai
+| Login                      | Register                         |
+| -------------------------- | -------------------------------- |
+| ![Login](./docs/login.png) | ![Register](./docs/register.png) |
 
-## Ringkasan
+## Tech Stack
 
-My eCommerce App adalah sebuah web aplikasi yang dibangun menguunakan Typescript , framework NEXT.js dan database MongoDB, jadi kerjakan dengan baik sebagai bekal portofolio kamu.
+- **Framework:** Next.js 16.2.6 (App Router)
+- **Database:** MongoDB (Native Driver)
+- **Styling:** Tailwind CSS v4
+- **Language:** TypeScript
+- **Auth:** JWT (stored in cookie)
+- **Validation:** Zod
+- **Other:** React Toastify, React Infinite Scroll
 
-Pada challenge ini, kamu diminta untuk membuat aplikasi client-server dengan detail sebagai berikut:
+## Features
 
-### Halaman
+- **Home** — hero banner, store highlights, and featured products
+- **Browse Products** — infinite scroll product listing with search by name
+- **Product Detail** — product image, tags, price, stock status, and description
+- **Wishlist** — save and manage favorite products (authenticated users only)
+- **Auth** — register and login with JWT stored in cookie
+- **Route Protection** — unauthenticated users redirected via `proxy.ts`
 
-- [ ] Halaman Register
-- [ ] Halaman Login
-- [ ] Halaman Home
-  - [ ] Banner Promo
-  - [ ] Detail info Ecommerce
-  - [ ] Featured Product (5-10 product) + “see-all”
-- [ ] Halaman Product
-- [ ] List Product
-  - [ ] Fitur Search
-  - [ ] Fitur Pagination (menggunakan infinite scroll)
-  - [ ] Fitur Add to wishlist
-- [ ] Halaman Detail Product
-  - [ ] Fitur Add to wishlist
-  - [ ] Implementasi Meta Tag di Head sesuai detail product
-- [ ] Halaman Wishlist Product
-  - [ ] List Wishlist
-  - [ ] Fitur Remove Wishlist
+## Getting Started
 
-### Fitur
+### Prerequisites
 
-- [ ] Fitur register
-- [ ] Fitur login
-- [ ] Fitur show list product
-- [ ] Fitur show detail product
-- [ ] Fitur add to wishlist
-- [ ] Fitur remove wishlist
-- [ ] Fitur search product berdasarkan nama (implement menerapkan debounce)
-- [ ] Fitur pagination (implement infinite scroll)
+- Node.js 18+
+- MongoDB connection URI
+
+### Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/AhmadSerafu/kakera.git
+cd kakera
+```
+
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Set up environment variables
+
+```bash
+cp .env-example .env
+```
+
+Fill in the following variables in `.env`:
+
+```env
+MONGOD_URI=
+JWT_SECRET=
+NEXT_PUBLIC_BASE_URL=
+```
+
+4. Run the development server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
